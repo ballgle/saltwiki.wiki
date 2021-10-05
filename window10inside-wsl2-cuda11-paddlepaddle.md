@@ -1,17 +1,28 @@
 
 如果按照[nvidia官方](https://docs.nvidia.com/cuda/wsl-user-guide/index.html)顺序是错误的，原因在于windows内部版会提前预装了cuda,目前已经到了11.10版本
 
+先后顺序是
+
+* 检查windows版本
+* 安装wsl2
+
 `conda install -c rapidsai -c nvidia -c numba -c conda-forge cudf=21.06 python=3.7 cudatoolkit=11.4`
 
 `wget https://developer.download.nvidia.com/compute/cuda/repos/wsl-ubuntu/x86_64/cuda-wsl-ubuntu.pin`
+
 `sudo mv cuda-wsl-ubuntu.pin /etc/apt/preferences.d/cuda-repository-pin-600`
+
 `wget https://developer.download.nvidia.com/compute/cuda/11.4.2/local_installers/cuda-repo-wsl-ubuntu-11-4-local_11.4.2-1_amd64.deb`
+
 `sudo dpkg -i cuda-repo-wsl-ubuntu-11-4-local_11.4.2-1_amd64.deb`
+
 `sudo apt-key add /var/cuda-repo-wsl-ubuntu-11-4-local/7fa2af80.pub`
+
 `sudo apt-get update`
+
 `sudo apt-get -y install cuda`
 
-
+```
 $ wget https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2004/x86_64/cuda-ubuntu2004.pin
 $ sudo mv cuda-ubuntu2004.pin /etc/apt/preferences.d/cuda-repository-pin-600
 $ wget https://developer.download.nvidia.com/compute/cuda/11.4.0/local_installers/cuda-repo-ubuntu2004-11-4-local_11.4.0-470.42.01-1_amd64.deb
@@ -19,6 +30,7 @@ $ wget https://developer.download.nvidia.com/compute/cuda/11.4.2/local_installer
 $ sudo dpkg -i cuda-repo-ubuntu2004-11-4-local_11.4.0-470.42.01-1_amd64.deb
 $ sudo apt-key add /var/cuda-repo-ubuntu2004-11-4-local/7fa2af80.pub
 $ sudo apt-get update
+```
 
 https://blog.csdn.net/momodosky/article/details/119673472  总体 
 
@@ -40,6 +52,7 @@ sudo add-apt-repository "deb https://mirrors.aliyun.com/nvidia-cuda/ubuntu2004/x
 
 sudo apt-get update
 sudo apt-get -y install cuda-11-4
+sudo apt-get install -y cuda-toolkit-11-4
 ```
 
 `PS C:\Users\xxz> wsl --install`
