@@ -1,5 +1,5 @@
 
-如果按照nvidia官网提示顺序是错误的，原因在于windows内部版会提前预装了cuda,目前已经到了11.10版本
+如果按照[nvidia官方](https://docs.nvidia.com/cuda/wsl-user-guide/index.html)顺序是错误的，原因在于windows内部版会提前预装了cuda,目前已经到了11.10版本
 
 `conda install -c rapidsai -c nvidia -c numba -c conda-forge cudf=21.06 python=3.7 cudatoolkit=11.4`
 
@@ -36,6 +36,24 @@ https://blog.csdn.net/Veritaz/article/details/113826386 用阿里云镜像加速
 `sudo add-apt-repository "deb https://mirrors.aliyun.com/nvidia-cuda/ubuntu2004/x86_64/ /"`
 `sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys F60F4B3D7FA2AF80`
 `sudo apt-get update`
-`sudo apt-get -y install cuda-11-1`
+`sudo apt-get -y install cuda-11-4`
 
+`PS C:\Users\xxz> wsl --install`
+`Windows Subsystem for Linux is already installed.`
+`The following is a list of valid distributions that can be installed.`
+`Install using 'wsl --install -d <Distro>'.`
 
+`NAME            FRIENDLY NAME`
+`Ubuntu          Ubuntu`
+`Debian          Debian GNU/Linux`
+`kali-linux      Kali Linux Rolling`
+`openSUSE-42     openSUSE Leap 42`
+`SLES-12         SUSE Linux Enterprise Server v12`
+`Ubuntu-16.04    Ubuntu 16.04 LTS`
+`Ubuntu-18.04    Ubuntu 18.04 LTS`
+`Ubuntu-20.04    Ubuntu 20.04 LTS`
+`PS C:\Users\xxz> wsl --update`
+`Checking for updates...`
+`No updates are available.`
+`Kernel version: 5.10.60.1`
+`PS C:\Users\xxz> wsl --install -d Ubuntu`
