@@ -6,6 +6,12 @@
 
 两台电脑中一台为开发服务器装win10inside，另外一台也不再需要用双系统，浪费很大，
 
+## 机器配置
+
+* geforce1060 5g 内存32g 1T
+
+* **偏GPU** gefore1070 ti 8g 内存16g windows中文版21H1 双ssd硬盘  222G
+
 先后顺序是
 
 * 检查windows版本
