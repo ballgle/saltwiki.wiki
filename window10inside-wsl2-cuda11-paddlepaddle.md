@@ -25,8 +25,8 @@
 ```
 $ wget https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2004/x86_64/cuda-ubuntu2004.pin
 $ sudo mv cuda-ubuntu2004.pin /etc/apt/preferences.d/cuda-repository-pin-600
-$ wget https://developer.download.nvidia.com/compute/cuda/11.4.0/local_installers/cuda-repo-ubuntu2004-11-4-local_11.4.0-470.42.01-1_amd64.deb
-$ wget https://developer.download.nvidia.com/compute/cuda/11.4.2/local_installers/cuda-repo-ubuntu2004-11-4-local_11.4.2-470.42.01-1_amd64.deb
+
+$ wget https://developer.download.nvidia.com/compute/cuda/11.4.2/local_installers/cuda-repo-ubuntu2004-11-4-local_11.4.2-470_470.57.02-0ubuntu1_amd64.deb
 $ sudo dpkg -i cuda-repo-ubuntu2004-11-4-local_11.4.0-470.42.01-1_amd64.deb
 $ sudo apt-key add /var/cuda-repo-ubuntu2004-11-4-local/7fa2af80.pub
 $ sudo apt-get update
@@ -74,3 +74,25 @@ sudo apt-get install -y cuda-toolkit-11-4
 `No updates are available.`
 `Kernel version: 5.10.60.1`
 `PS C:\Users\xxz> wsl --install -d Ubuntu`
+
+## 5.设置cuda环境变量
+
+在主目录下的~/.bashrc文件添加如下路径：
+
+`sudo su -`
+`vim ~/.bashrc`
+
+末尾添加并保存：
+```
+export CUDA_HOME=/usr/local/cuda
+export PATH=$PATH:$CUDA_HOME/bin
+export LD_LIBRARY_PATH=/usr/local/cuda-11.4/lib64${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
+```
+如果提示缺少相应的依赖库，直接执行如下代码自动安装相应的依赖库
+
+`sudo apt-get install freeglut3-dev build-essential libx11-dev libxmu-dev libxi-dev libgl1-mesa-glx libglu1-mesa libglu1-mesa-dev`
+
+## 检查 
+
+`/usr/local/cuda-11.4/bin/nvcc -V `
+
