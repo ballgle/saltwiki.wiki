@@ -1,5 +1,10 @@
+# 总体
 
 如果按照[nvidia官方](https://docs.nvidia.com/cuda/wsl-user-guide/index.html)顺序是错误的，原因在于windows内部版会提前预装了cuda,目前已经到了11.10版本
+
+设计架构为在inside版本中我们用docker和cuda,在普通win10版本中我们只用docker，全部安装Minancoda
+
+两台电脑中一台为开发服务器装win10inside，另外一台也不再需要用双系统，浪费很大，
 
 先后顺序是
 
@@ -95,4 +100,30 @@ export LD_LIBRARY_PATH=/usr/local/cuda-11.4/lib64${LD_LIBRARY_PATH:+:${LD_LIBRAR
 ## 检查 
 
 `/usr/local/cuda-11.4/bin/nvcc -V `
+
+最早安装完成wsl2,检查的方式如下，如果显示为5.10.60.1-microsoft-standard-WSL2,是正确的wsl2,截止2021年10月6日
+
+`uname -r`
+
+再用wal -l -v命令检查已经安装的app及版本号
+
+## 坑
+
+### **1、nvi### dia官网介绍通过wsl安装docker，实际上还是建议安装windows原装docker**
+
+`WSL DETECTED: We recommend using Docker Desktop for Windows.`
+`Please get Docker Desktop from https://www.docker.com/products/docker-desktop`
+
+### 2、nvcc命令默认不会安装，不要傻呼呼按照提示安装什么nvidia-cuda-toolkit，解决方法如下.
+
+```
+sudo vi /etc/profile
+
+```
+### **3、如何查看wsl下的文件**
+
+`cd \\wsl$\ubuntu`
+
+
+
 
