@@ -40,4 +40,66 @@ sudo apt-get update
 
 `sudo apt-get install libcudnn8-dev=8.2.4.15-1+cuda11.4`
 
-有
+### 下载libcudnn8-samples_8.2.4.15-1+cuda11.4_amd64.deb
+
+`sudo dpkg -i libcudnn8-samples_8.2.4.15-1+cuda11.4_amd64.deb `
+
+验证1：
+
+```
+Copy the cuDNN samples to a writable path.
+$cp -r /usr/src/cudnn_samples_v8/ $HOME
+Go to the writable path.
+$ cd  $HOME/cudnn_samples_v8/mnistCUDNN
+Compile the mnistCUDNN sample.
+$make clean && make
+Run the mnistCUDNN sample.
+$ ./mnistCUDNN
+If cuDNN is properly installed and running on your Linux system, you will see a message similar to the following:
+Test passed!
+```
+**验证2：** (测试通过）
+
+```
+Copy the cuDNN samples to a writable path.
+$cp -r /usr/src/cudnn_samples_v8/ $HOME
+Go to the writable path.
+$ cd  $HOME/cudnn_samples_v8/RNN_v8.0
+Compile the RNN_v8.0sample.
+$make clean && make
+Run the RNN_v8.0sample.
+$ ./RNN
+If cuDNN is properly installed and running on your Linux system, you will see a message similar to the following:
+[INFO] Default RNN sample parameters will be used!
+[INFO] RNN sample parameters:
+[INFO] RNN seqLength        =    20
+[INFO] RNN numLayers        =     2
+[INFO] RNN inputSize        =   512
+[INFO] RNN hiddenSize       =   512
+[INFO] RNN projSize         =   512 (disabled)
+[INFO] RNN miniBatch        =    64
+[INFO] RNN inputMode        =     0 (CUDNN_LINEAR_INPUT)
+[INFO] RNN dirMode          =     0 (CUDNN_UNIDIRECTIONAL)
+[INFO] RNN cellMode         =     0 (CUDNN_RNN_RELU)
+[INFO] RNN biasMode         =     2 (CUDNN_RNN_DOUBLE_BIAS)
+[INFO] RNN algorithm        =     0 (CUDNN_RNN_ALGO_STANDARD)
+[INFO] RNN mathPrecision    =     0 (CUDNN_DATA_FLOAT)
+[INFO] RNN mathType         =     0 (CUDNN_DEFAULT_MATH)
+[INFO] RNN dataType         =     0 (CUDNN_DATA_FLOAT)
+[INFO] RNN dropout          =     0
+[INFO] weightSpaceSize : 4.00781 MiB
+[INFO] workSpaceSize   : 24.75 MiB
+[INFO] reserveSpaceSize: 7.50002 MiB
+
+[INFO] Total required memory        : 52.7346 MiB
+[INFO] Total available device memory: 5119.81 MiB
+[INFO] timeForward        : 790.73999 ms
+[INFO] timeBackwardData   : 1024.91858 ms
+[INFO] timeBackwardWeights: 1.97734 ms
+[INFO] Forward:   3 GFLOPS
+[INFO] Backward:   5 GFLOPS, (  3 GFLOPS), (1358 GFLOPS)
+y checksum 1.315793E+06     hy checksum 1.315212E+05
+dx checksum 6.676004E+01    dhx checksum 6.425064E+01
+dw checksum 1.453750E+09
+Output saved to result.txt
+```
