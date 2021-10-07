@@ -99,6 +99,11 @@ sudo apt-get install -y cuda-toolkit-11-4
 `Kernel version: 5.10.60.1`
 `PS C:\Users\xxz> wsl --install -d Ubuntu`
 ## 安装docker
+ 安装加速器
+
+`{`
+  `"registry-mirrors": ["https://***.mirror.aliyuncs.com"]`
+`}`
 
 ### 
 ```
