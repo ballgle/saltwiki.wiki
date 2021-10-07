@@ -98,8 +98,18 @@ sudo apt-get install -y cuda-toolkit-11-4
 `No updates are available.`
 `Kernel version: 5.10.60.1`
 `PS C:\Users\xxz> wsl --install -d Ubuntu`
+## 安装docker
 
-## 5.设置cuda环境变量
+### 
+```
+# Running Windows 10 17.09?
+sudo mkdir /c
+sudo mkdir /d
+sudo mount --bind /mnt/c /c
+sudo mount --bind /mnt/d /d
+```
+
+## 5.设置cuda环境变量(可选，新版本也许没必要）
 
 在主目录下的~/.bashrc文件添加如下路径：
 
@@ -151,3 +161,20 @@ sudo vi /etc/profile
 Make sure you have installed the NVIDIA driver and Docker engine for your Linux distribution Note that you do not need to install the CUDA Toolkit on the host system, but the NVIDIA driver needs to be installed
 ···
 
+### 如何将docker安装到非系统盘
+
+参考 https://github.com/DDoSolitary/LxRunOffline
+`scoop search lxrunoffline`
+`scoop install lxrunoffline`
+
+LxRunOffline move -n Ubuntu -d D:\wsl\Ubuntu,如果报错下面方法解决：
+
+```
+LxRunOffline：https://github.com/DDoSolitary/LxRunOffline/releases
+如果使用过程中报以下错误，则应使用此版本：
+https://ddosolitary-builds.sourceforge.io/LxRunOffline/LxRunOffline-v3.5.0-11-gfdab71a-msvc.zip
+具体操作步骤可参考https://blog.csdn.net/Jioho_chen/article/details/103988647
+```
+
+迁移完成后查看用
+'LxRunOffline.exe get-dir -n Ubuntu'
