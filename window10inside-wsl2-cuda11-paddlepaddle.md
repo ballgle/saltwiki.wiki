@@ -14,7 +14,7 @@
 
 ## 机器配置
 
-* win11 22471.1000 geforce1060 5g 内存32g 1T
+* win11 22471.1000 geforce1060-GTX 5g 内存32g 1T
 
 * **偏GPU** gefore1070 ti 8g 内存16g windows中文版21H1 双ssd硬盘  222G
 
