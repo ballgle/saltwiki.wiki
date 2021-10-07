@@ -1,21 +1,34 @@
 # 总体
 
-如果按照[nvidia官方](https://docs.nvidia.com/cuda/wsl-user-guide/index.html)顺序是错误的，原因在于windows内部版会提前预装了cuda,目前已经到了11.10版本
+参考nvidia和 [微软官方文档}(https://docs.microsoft.com/zh-cn/windows/ai/directml/gpu-cuda-in-wsl)安装测试。
 
-设计架构为在inside版本中我们用docker和cuda,在普通win10版本中我们只用docker，全部安装Minancoda
+如果按照[nvidia官方](https://docs.nvidia.com/cuda/wsl-user-guide/index.html)顺序是错误的，原因在于windows内部版会提前预装了cuda,目前已经到了11.10版本;
 
-两台电脑中一台为开发服务器装win10inside，另外一台也不再需要用双系统，浪费很大，
+另外关于是否在ubuntu中安装docker，目前windows docker已经支持wls2，注意下面细节就好
+
+![docker in windows](https://imgconvert.csdnimg.cn/aHR0cHM6Ly91cGxvYWQtaW1hZ2VzLmppYW5zaHUuaW8vdXBsb2FkX2ltYWdlcy82NjQ1MDcyLWRmMzk0MDBhNWNjMzU1MWIucG5nP2ltYWdlTW9ncjIvYXV0by1vcmllbnQvc3RyaXB8aW1hZ2VWaWV3Mi8yL3cvMTIwMC9mb3JtYXQvd2VicA?x-oss-process=image/format,png)
+
+设计架构为在win11 inside  preview版本中我们用docker和cuda,在普通win10版本中我们只用docker，全部安装Minancoda
+
+两台电脑中一台为开发服务器装win10inside，另外一台也不再需要用双系统，浪费.
 
 ## 机器配置
 
-* geforce1060 5g 内存32g 1T
+* win11 22471.1000 geforce1060 5g 内存32g 1T
 
 * **偏GPU** gefore1070 ti 8g 内存16g windows中文版21H1 双ssd硬盘  222G
 
 先后顺序是
 
-* 检查windows版本
-* 安装wsl2
+* 检查windows版本 ver=22471.1000
+* 安装wsl2 (wsl.exe --update) ver=5.10.60.1
+* 安装windows cuda
+* 安装linux cuda
+* 安装[docker](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html#docker),注意仅需要在宿主windows上安装docker即可
+* 可选 安装Minanconda
+
+
+* cuda正常后，开始安装
 
 `conda install -c rapidsai -c nvidia -c numba -c conda-forge cudf=21.06 python=3.7 cudatoolkit=11.4`
 
@@ -131,5 +144,10 @@ sudo vi /etc/profile
 `cd \\wsl$\ubuntu`
 
 
+### 在ubuntu里面不需要将 CUDA Toolkit 安装在host system
 
+参考 https://github.com/NVIDIA/nvidia-docker ，原文为
+···
+Make sure you have installed the NVIDIA driver and Docker engine for your Linux distribution Note that you do not need to install the CUDA Toolkit on the host system, but the NVIDIA driver needs to be installed
+···
 
