@@ -16,6 +16,10 @@ $ cd Paddle
 ```
 nvidia-docker run --name paddle-test -v $PWD:/paddle --network=host -it registry.baidubce.com/paddlepaddle/paddle:latest-gpu-cuda10.2-cudnn7-dev /bin/bash
 ```
+
+然后进行cmake:
+
+```
 echo $path
 
 cd ~/dev/Paddle/build
@@ -26,11 +30,14 @@ export PATH=/usr/local/cuda/bin:$PATH   //解决No CMAKE_CUDA_COMPILER could be 
 
 conda activate directml
 
-apt-get install -y patchelf
+pip install -r python/requirements.txt
+
+sudo apt-get install -y patchelf
 
 cmake .. -DPYTHON_EXECUTABLE:FILEPATH=/home/dragon/miniconda3/envs/directml/bin/python3  -DWITH_GPU=ON -DWITH_TESTING=OFF -DCMAKE_BUILD_TYPE=Release  -DCUDA_ARCH_NAME=All 
 
 ```
+
 编译成功后运行：
 
 'make -j$(nproc)'
