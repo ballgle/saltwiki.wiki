@@ -103,3 +103,35 @@ dx checksum 6.676004E+01    dhx checksum 6.425064E+01
 dw checksum 1.453750E+09
 Output saved to result.txt
 ```
+
+验证3
+
+```
+~/cudnn_samples_v8/conv_sample$ ./conv_sample
+Executing: conv_sample
+Using format CUDNN_TENSOR_NCHW (for INT8x4 and INT8x32 tests use CUDNN_TENSOR_NCHW_VECT_C)
+Testing single precision
+====USER DIMENSIONS====
+input dims are 1, 32, 4, 4
+filter dims are 32, 32, 1, 1
+output dims are 1, 32, 4, 4
+====PADDING DIMENSIONS====
+padded input dims are 1, 32, 4, 4
+padded filter dims are 32, 32, 1, 1
+padded output dims are 1, 32, 4, 4
+Testing conv
+^^^^ CUDA : elapsed = 4.69457 sec,
+Test PASSED
+Testing half precision (math in single precision)
+====USER DIMENSIONS====
+input dims are 1, 32, 4, 4
+filter dims are 32, 32, 1, 1
+output dims are 1, 32, 4, 4
+====PADDING DIMENSIONS====
+padded input dims are 1, 32, 4, 4
+padded filter dims are 32, 32, 1, 1
+padded output dims are 1, 32, 4, 4
+Testing conv
+^^^^ CUDA : elapsed = 0.000651121 sec,
+Test PASSED
+```
