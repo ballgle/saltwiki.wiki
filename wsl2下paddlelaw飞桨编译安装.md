@@ -34,6 +34,8 @@ pip install -r python/requirements.txt
 
 sudo apt-get install -y patchelf
 
+// 关键点在dwith_gpu参数，及编译gpu版本
+
 cmake .. -DPYTHON_EXECUTABLE:FILEPATH=/home/dragon/miniconda3/envs/directml/bin/python3  -DWITH_GPU=ON -DWITH_TESTING=OFF -DCMAKE_BUILD_TYPE=Release  -DCUDA_ARCH_NAME=All 
 
 ```
@@ -60,6 +62,6 @@ PROXY_PORT=10809
 
 ALL_PROXY="http://$WINDOWS_NAMESERVER:$PROXY_PORT"
 
-## 编译成功后运行：
+## 编译成功后运行，如果是4个cpu，则make -j4：
 
 'make -j$(nproc)'
