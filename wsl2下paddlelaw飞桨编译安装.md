@@ -62,6 +62,10 @@ PROXY_PORT=10809
 
 ALL_PROXY="http://$WINDOWS_NAMESERVER:$PROXY_PORT"
 
-## 编译成功后运行，如果是4个cpu，则make -j4：
+如果编译过程中显示“Too many open files”错误时，请使用指令 ulimit -n 8192 来增大当前进程允许打开的文件数，一般来说8192可以保证编译完成。
+
+## 编译成功后运行，如果是4个cpu，则make -j4,推荐直接用下面：
+
+'ulimit -n 8192'
 
 'make -j$(nproc)'
