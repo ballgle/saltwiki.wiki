@@ -37,7 +37,29 @@ sudo apt-get install -y patchelf
 cmake .. -DPYTHON_EXECUTABLE:FILEPATH=/home/dragon/miniconda3/envs/directml/bin/python3  -DWITH_GPU=ON -DWITH_TESTING=OFF -DCMAKE_BUILD_TYPE=Release  -DCUDA_ARCH_NAME=All 
 
 ```
+## wsl2设置代理
 
-编译成功后运行：
+以一种方法：
+
+```
+#!/bin/bash
+host_ip=$(cat /etc/resolv.conf |grep "nameserver" |cut -f 2 -d " ")
+export ALL_PROXY="http://$host_ip:10809"
+```
+方法其实很简单，首先通过cat /etc/resolv.conf来查看宿主机器的ip
+
+**第二种方法：**
+
+使用[proxy脚本](https://www.cnblogs.com/yingming006/p/14223290.htmlc)
+
+运行： proxy start | stop | status
+
+注意有时候是不能使用socks5的，我们需要 vi ~/.set-wsl2-proxy.sh,修改如下：
+
+PROXY_PORT=10809
+
+ALL_PROXY="http://$WINDOWS_NAMESERVER:$PROXY_PORT"
+
+## 编译成功后运行：
 
 'make -j$(nproc)'
