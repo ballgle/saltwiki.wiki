@@ -12,12 +12,12 @@ $ cd Paddle
 
 ## 编译GPU版本的PaddlePaddle：
 
-### docker
+### docker版
 ```
 nvidia-docker run --name paddle-test -v $PWD:/paddle --network=host -it registry.baidubce.com/paddlepaddle/paddle:latest-gpu-cuda10.2-cudnn7-dev /bin/bash
 ```
 
-然后进行cmake:
+### 本地编译版cmake:
 
 ```
 echo $path
@@ -26,9 +26,9 @@ cd ~/dev/Paddle/build
 
 sudo apt install cmake
 
-export PATH=/usr/local/cuda/bin:$PATH   //解决No CMAKE_CUDA_COMPILER could be found
+export PATH=/usr/local/cuda/bin:$PATH   //解决No CMAKE_CUDA_COMPILER could be found，如果在bashrc或profile中已经设置就不用了
 
-conda activate directml
+conda activate directml或base
 
 pip install -r python/requirements.txt
 
