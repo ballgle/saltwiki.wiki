@@ -74,12 +74,34 @@ ALL_PROXY="http://$WINDOWS_NAMESERVER:$PROXY_PORT"
 
 ## 编译成功后运行，如果是4个cpu，则make -j4,推荐直接用下面：
 
+```
 ulimit -n 8192
 
 make -j$(nproc)
 
+//安装
+ 
+cd python/dist
 
+pip3 install -U paddlepaddle_gpu-0.0.0-cp39-cp39-linux_x86_64.whl
 
+//验证
+
+~/dev/Paddle/build/python/dist$ python
+Python 3.9.5 (default, Jun  4 2021, 12:28:51)
+[GCC 7.5.0] :: Anaconda, Inc. on linux
+Type "help", "copyright", "credits" or "license" for more information.
+>>> import paddle
+>>> paddle.utils.run_check()
+Running verify PaddlePaddle program ...
+W1009 23:27:25.061866  2387 device_context.cc:447] Please NOTE: device: 0, GPU Compute Capability: 6.1, Driver API Version: 11.6, Runtime API Version: 11.4
+W1009 23:27:25.428995  2387 device_context.cc:465] device: 0, cuDNN Version: 8.2.
+PaddlePaddle works well on 1 GPU.
+PaddlePaddle works well on 1 GPUs.
+PaddlePaddle is installed successfully! Let's start deep learning with PaddlePaddle now.
+>>> exit()
+
+```
 ***
 
 ## 如何设置环境变量
