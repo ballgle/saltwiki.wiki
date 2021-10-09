@@ -12,8 +12,13 @@ $ cd Paddle
 
 ## 编译GPU版本的PaddlePaddle：
 
-### docker版
+### docker编译版
+
 ```
+nvidia-docker run --name paddle-test -v $PWD:/paddle --network=host -it registry.baidubce.com/paddlepaddle/paddle:latest-dev-cuda11.4.1-cudnn8-gcc82 /bin/bash
+
+or
+
 nvidia-docker run --name paddle-test -v $PWD:/paddle --network=host -it registry.baidubce.com/paddlepaddle/paddle:latest-gpu-cuda10.2-cudnn7-dev /bin/bash
 ```
 
@@ -39,7 +44,7 @@ export PYTHON_INCLUDE_DIRS=[python-include-path]
 
 // 关键点在dwith_gpu参数，及编译gpu版本,据观察在新的版本中-DCMAKE_BUILD_TYPE=Release已经被忽略了，改为DCMAKE_CFG_INTDIR=Release
 
-cmake .. -DPYTHON_EXECUTABLE:FILEPATH=/home/dragon/miniconda3/bin/python3  -DPYTHON_INCLUDE_DIR:PATH=/home/dragon/miniconda3/include/python3.9 -DPYTHON_LIBRARY:FILEPATH=/home/dragon/miniconda3/lib/python3.9 -DWITH_GPU=ON -DWITH_TESTING=OFF   -DCUDA_ARCH_NAME=All   -DCMAKE_CFG_INTDIR=Release
+cmake .. -DPYTHON_EXECUTABLE:FILEPATH=/home/dragon/miniconda3/bin/python3  -DPYTHON_INCLUDE_DIR:PATH=/home/dragon/miniconda3/include/python3.9 -DPYTHON_LIBRARY:FILEPATH=/home/dragon/miniconda3/lib/libpython3.9.so -DWITH_GPU=ON -DWITH_TESTING=OFF   -DCUDA_ARCH_NAME=All   -DCMAKE_CFG_INTDIR=Release
 
 ```
 ## wsl2设置代理
