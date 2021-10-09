@@ -32,11 +32,11 @@ conda activate directml
 
 pip install -r python/requirements.txt
 
-sudo apt-get install -y patchelf
+sudo apt-get install -y patchelf  //这个还是必须装的
 
-// 关键点在dwith_gpu参数，及编译gpu版本
+// 关键点在dwith_gpu参数，及编译gpu版本,据观察在新的版本中-DCMAKE_BUILD_TYPE=Release已经被忽略了，改为DCMAKE_CFG_INTDIR=Release
 
-cmake .. -DPYTHON_EXECUTABLE:FILEPATH=/home/dragon/miniconda3/envs/directml/bin/python3  -DWITH_GPU=ON -DWITH_TESTING=OFF -DCMAKE_BUILD_TYPE=Release  -DCUDA_ARCH_NAME=All 
+cmake .. -DPYTHON_EXECUTABLE:FILEPATH=/home/dragon/miniconda3/bin/python3  -DWITH_GPU=ON -DWITH_TESTING=OFF   -DCUDA_ARCH_NAME=All   -DCMAKE_CFG_INTDIR=Release
 
 ```
 ## wsl2设置代理
@@ -66,6 +66,29 @@ ALL_PROXY="http://$WINDOWS_NAMESERVER:$PROXY_PORT"
 
 ## 编译成功后运行，如果是4个cpu，则make -j4,推荐直接用下面：
 
-'ulimit -n 8192'
+ulimit -n 8192
 
-'make -j$(nproc)'
+make -j$(nproc)
+
+
+
+***
+
+## 如何设置环境变量
+
+```
+$ sudo gedit /etc/profile
+$ sudo vim ~/.bashrc 
+```
+
+/etc/profile影响所有用户，~/.bashrc影响当前用户使用的bash shell 。
+
+```
+export PATH=/usr/local/cuda/bin${PATH:+:${PATH}}
+export LD_LIBRARY_PATH=/usr/local/cuda/lib64${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
+export CUDA_HOME=/usr/local/cuda
+```
+
+## 提示警告 最合适的gcc版本是8.2
+
+暂时发现原装的9版本没什么问题。 
