@@ -1,6 +1,6 @@
 # 总体
 
-参考nvidia和 [微软官方文档}(https://docs.microsoft.com/zh-cn/windows/ai/directml/gpu-cuda-in-wsl)安装测试。
+参考nvidia和 [微软官方文档](https://docs.microsoft.com/zh-cn/windows/ai/directml/gpu-cuda-in-wsl)安装测试。
 
 如果按照[nvidia官方](https://docs.nvidia.com/cuda/wsl-user-guide/index.html)顺序是错误的，原因在于windows内部版会提前预装了cuda,目前已经到了11.10版本;
 
