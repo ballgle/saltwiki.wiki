@@ -185,3 +185,13 @@ https://ddosolitary-builds.sourceforge.io/LxRunOffline/LxRunOffline-v3.5.0-11-gf
 
 迁移完成后查看用
 'LxRunOffline.exe get-dir -n Ubuntu'
+
+### 检测性能，如果寻找不到显卡需要重新打开终端
+
+```
+In some cases, when running a Docker container, you may encounter nvidia-container-cli : initialization error:
+$ sudo docker run --gpus all nvcr.io/nvidia/k8s/cuda-sample:nbody nbody -gpu -benchmark
+docker: Error response from daemon: OCI runtime create failed: container_linux.go:349: starting container process caused "process_linux.go:449: container init caused \"process_linux.go:432: running prestart hook 0 caused \\\"error running hook: exit status 1, stdout: , stderr: nvidia-container-cli: initialization error: driver error: failed to process request\\\\n\\\"\"": unknown.
+ERRO[0000] error waiting for container: context canceled  
+
+```
