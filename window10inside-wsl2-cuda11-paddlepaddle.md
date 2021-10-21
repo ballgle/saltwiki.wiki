@@ -219,3 +219,5 @@ GPU Device 0: "Pascal" with compute capability 6.1
 = 2535.909 single-precision GFLOP/s at 20 flops per interaction
 
 ```
+
+or Users can also now query the GPU architecture in plain text using "nvidia-smi -q"
