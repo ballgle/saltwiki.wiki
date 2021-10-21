@@ -203,3 +203,19 @@ GPU Device 0: "Pascal" with compute capability 6.1
 = 5180.995 single-precision GFLOP/s at 20 flops per interaction
 
 ```
+
+one other gpu is:
+
+```
+> Windowed mode
+> Simulation data stored in video memory
+> Single precision floating point simulation
+> 1 Devices used for simulation
+GPU Device 0: "Pascal" with compute capability 6.1
+
+> Compute 6.1 CUDA device: [NVIDIA GeForce GTX 1060 5GB]
+10240 bodies, total time for 10 iterations: 8.270 ms
+= 126.795 billion interactions per second
+= 2535.909 single-precision GFLOP/s at 20 flops per interaction
+
+```
