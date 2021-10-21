@@ -191,7 +191,15 @@ https://ddosolitary-builds.sourceforge.io/LxRunOffline/LxRunOffline-v3.5.0-11-gf
 ```
 In some cases, when running a Docker container, you may encounter nvidia-container-cli : initialization error:
 $ sudo docker run --gpus all nvcr.io/nvidia/k8s/cuda-sample:nbody nbody -gpu -benchmark
-docker: Error response from daemon: OCI runtime create failed: container_linux.go:349: starting container process caused "process_linux.go:449: container init caused \"process_linux.go:432: running prestart hook 0 caused \\\"error running hook: exit status 1, stdout: , stderr: nvidia-container-cli: initialization error: driver error: failed to process request\\\\n\\\"\"": unknown.
-ERRO[0000] error waiting for container: context canceled  
+> Windowed mode
+> Simulation data stored in video memory
+> Single precision floating point simulation
+> 1 Devices used for simulation
+GPU Device 0: "Pascal" with compute capability 6.1
+
+> Compute 6.1 CUDA device: [NVIDIA GeForce GTX 1070 Ti]
+19456 bodies, total time for 10 iterations: 14.612 ms
+= 259.050 billion interactions per second
+= 5180.995 single-precision GFLOP/s at 20 flops per interaction
 
 ```
