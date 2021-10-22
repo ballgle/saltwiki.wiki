@@ -221,3 +221,25 @@ GPU Device 0: "Pascal" with compute capability 6.1
 ```
 
 or Users can also now query the GPU architecture in plain text using "nvidia-smi -q"
+
+###  /mnt目录下挂载的文件系统默认权限为777的问题
+
+把下面automount的选项添加到/etc/wsl.conf文件中
+```
+[automount]
+enabled = true
+root = /mnt/
+options = "metadata,umask=22,fmask=11"
+mountFsTab = false
+```
+在.profile、.bashrc、.zshrc或者其他shell配置文件中重新设置一下umask
+
+```
+#Fix mkdir command has wrong permissions
+if grep -q Microsoft /proc/version; then
+  if [ "$(umask)" == '0000' ]; then
+  umask 0022
+  fi
+fi
+
+```
