@@ -46,7 +46,7 @@ sudo apt-get -y install cuda
 sudo apt list --upgradable  # 一定要看看以前哪些插件需要升级
 sudo apt upgrade
 ```
-* cuda正常后，开始安装(**已经作废**)
+* cuda正常后，开始安装(**机器配置差的用,也就是无法用directml或者无法升级到win11的,cpu不支持的,没必要安装其他版本**)
 
 `conda install -c rapidsai -c nvidia -c numba -c conda-forge cudf=21.06 python=3.7 cudatoolkit=11.4`
 
@@ -57,7 +57,7 @@ sudo apt upgrade
 `wget https://developer.download.nvidia.com/compute/cuda/11.4.2/local_installers/cuda-repo-wsl-ubuntu-11-4-local_11.4.2-1_amd64.deb`
 
 `sudo dpkg -i cuda-repo-wsl-ubuntu-11-4-local_11.4.2-1_amd64.deb`
-
+`sudo apt-key del /var/cuda-repo-wsl-ubuntu-11-5-local/7fa2af80.pub`
 `sudo apt-key add /var/cuda-repo-wsl-ubuntu-11-4-local/7fa2af80.pub`
 
 `sudo apt-get update`
