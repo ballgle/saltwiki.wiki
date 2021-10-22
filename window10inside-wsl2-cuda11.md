@@ -261,3 +261,17 @@ if grep -q Microsoft /proc/version; then
 fi
 
 ```
+
+### /usr/lib/wsl/lib/libcuda.so.1 is not a symbolic link
+
+原因，/usr/lib/wsl/lib/目录下都是文件而不是链接
+
+又因为该目录只读，因此只能将在其他目录操作，具体步骤如下
+
+```
+cd /usr/lib/wsl
+sudo mkdir lib2
+sudo ln -s lib/* lib2
+```
+
+之后将文件/etc/ld.so.conf.d/ld.wsl.conf中的 /usr/lib/wsl/lib 改为 /usr/lib/wsl/lib2
