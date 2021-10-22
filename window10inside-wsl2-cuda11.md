@@ -6,6 +6,8 @@ nvidia驱动安装注意每个显卡适配都不一样,参考[nvidia](https://ww
 
 cuda工具的安装不需要安装最新的版本,要到[这里](https://developer.nvidia.com/cuda-toolkit-archive)去找老版本,目前看来最高标配是**11.4.2-470_470.57.02**
 
+动手前仔细阅读[11.4.2文本](https://docs.nvidia.com/cuda/archive/11.4.2/)
+
 如果按照[nvidia官方](https://docs.nvidia.com/cuda/wsl-user-guide/index.html)顺序是错误的，原因在于windows内部版会提前预装了cuda,目前已经到了11.10版本;
 
 另外关于是否在ubuntu中安装docker，目前windows docker已经支持wls2，注意下面细节就好
