@@ -135,3 +135,21 @@ Testing conv
 ^^^^ CUDA : elapsed = 0.000651121 sec,
 Test PASSED
 ```
+
+# TensorRT 安装
+
+# Install TensorRT. Requires that libcudnn8 is installed above.
+
+old version:
+```
+sudo apt-get install -y --no-install-recommends libnvinfer7=7.1.3-1+cuda11.0 \
+    libnvinfer-dev=7.1.3-1+cuda11.0 \
+    libnvinfer-plugin7=7.1.3-1+cuda11.0
+```
+
+new version is in [aliyun](http://mirrors.aliyun.com/nvidia-cuda/ubuntu2004/x86_64/) :
+```
+sudo apt-get install -y --no-install-recommends libnvinfer8=8.2.0-1+cuda11.4 \
+libnvinfer-dev=8.2.0-1+cuda11.4 \
+libnvinfer-plugin8=8.2.0-1+cuda11.4 
+```
