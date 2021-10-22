@@ -33,7 +33,17 @@ cuda工具的安装不需要安装最新的版本,要到[这里](https://develop
 * 安装[docker](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html#docker),注意仅需要在宿主windows上安装docker即可
 * 可选 安装Minanconda
 
+默认下载cuda in wsl安装后好像只能到11.4,需要用官方命令在ubuntu里面安装下:
 
+```
+wget https://developer.download.nvidia.com/compute/cuda/repos/wsl-ubuntu/x86_64/cuda-wsl-ubuntu.pin
+sudo mv cuda-wsl-ubuntu.pin /etc/apt/preferences.d/cuda-repository-pin-600
+wget https://developer.download.nvidia.com/compute/cuda/11.5.0/local_installers/cuda-repo-wsl-ubuntu-11-5-local_11.5.0-1_amd64.deb
+sudo dpkg -i cuda-repo-wsl-ubuntu-11-5-local_11.5.0-1_amd64.deb
+sudo apt-key add /var/cuda-repo-wsl-ubuntu-11-5-local/7fa2af80.pub
+sudo apt-get update
+sudo apt-get -y install cuda
+```
 * cuda正常后，开始安装
 
 `conda install -c rapidsai -c nvidia -c numba -c conda-forge cudf=21.06 python=3.7 cudatoolkit=11.4`
