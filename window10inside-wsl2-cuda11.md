@@ -43,8 +43,10 @@ sudo dpkg -i cuda-repo-wsl-ubuntu-11-5-local_11.5.0-1_amd64.deb
 sudo apt-key add /var/cuda-repo-wsl-ubuntu-11-5-local/7fa2af80.pub
 sudo apt-get update
 sudo apt-get -y install cuda
+sudo apt list --upgradable  # 一定要看看以前哪些插件需要升级
+sudo apt upgrade
 ```
-* cuda正常后，开始安装
+* cuda正常后，开始安装(**已经作废**)
 
 `conda install -c rapidsai -c nvidia -c numba -c conda-forge cudf=21.06 python=3.7 cudatoolkit=11.4`
 
