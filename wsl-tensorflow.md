@@ -17,6 +17,8 @@ https://www.tensorflow.org/install/gpu
 
 ## 验证安装 
 
+docker run -it --gpus all -p 8888:8888 tensorflow/tensorflow:latest-gpu-py3-jupyter 
+
 ### tf 1.15
 
 `import tensorflow as tf`
