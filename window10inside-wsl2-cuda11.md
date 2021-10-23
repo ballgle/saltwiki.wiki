@@ -265,6 +265,7 @@ if grep -q Microsoft /proc/version; then
 fi
 
 ```
+以上不一定准确,最后以[官方回答为主](https://github.com/Microsoft/WSL/issues/81).
 
 ### /usr/lib/wsl/lib/libcuda.so.1 is not a symbolic link
 
