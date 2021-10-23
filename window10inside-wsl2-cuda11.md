@@ -30,9 +30,30 @@ https://gsy00517.github.io/ubuntu20200126083448/
 
 `sudo dpkg -P cuda-repo-wsl-ubuntu-11-5-local`
 
-![docker in windows]
+在没有安装toolkit之前,安装完cuda-11-4之后是这样的:
+```
+ii  libnvidia-cfg1-495:amd64             495.29.05-0ubuntu1                    amd64        NVIDIA binary OpenGL/GLX configuration library
+ii  libnvidia-common-495                 495.29.05-0ubuntu1                    all          Shared files used by the NVIDIA libraries
+ii  libnvidia-compute-495:amd64          495.29.05-0ubuntu1                    amd64        NVIDIA libcompute package
+ii  libnvidia-decode-495:amd64           495.29.05-0ubuntu1                    amd64        NVIDIA Video Decoding runtime libraries
+ii  libnvidia-encode-495:amd64           495.29.05-0ubuntu1                    amd64        NVENC Video Encoding runtime library
+ii  libnvidia-extra-495:amd64            495.29.05-0ubuntu1                    amd64        Extra libraries for the NVIDIA driver
+ii  libnvidia-fbc1-495:amd64             495.29.05-0ubuntu1                    amd64        NVIDIA OpenGL-based Framebuffer Capture runtime library
+ii  libnvidia-gl-495:amd64               495.29.05-0ubuntu1                    amd64        NVIDIA OpenGL/GLX/EGL/GLES GLVND libraries and Vulkan ICD
+ii  nvidia-compute-utils-495             495.29.05-0ubuntu1                    amd64        NVIDIA compute utilities
+ii  nvidia-dkms-495                      495.29.05-0ubuntu1                    amd64        NVIDIA DKMS package
+ii  nvidia-driver-495                    495.29.05-0ubuntu1                    amd64        NVIDIA driver metapackage
+ii  nvidia-kernel-common-495             495.29.05-0ubuntu1                    amd64        Shared files used with the kernel module
+ii  nvidia-kernel-source-495             495.29.05-0ubuntu1                    amd64        NVIDIA kernel source package
+ii  nvidia-modprobe                      495.29.05-0ubuntu1                    amd64        Load the NVIDIA kernel driver and create device files
+ii  nvidia-prime                         0.8.16~0.20.04.1                      all          Tools to enable NVIDIA's Prime
+ii  nvidia-settings                      495.29.05-0ubuntu1                    amd64        Tool for configuring the NVIDIA graphics driver
+ii  nvidia-utils-495                     495.29.05-0ubuntu1                    amd64        NVIDIA driver support binaries
+ii  screen-resolution-extra              0.18build1                            all          Extension for the nvidia-settings control panel
+ii  xserver-xorg-video-nvidia-495        495.29.05-0ubuntu1                    amd64        NVIDIA binary Xorg driver
+```
 
-(https://imgconvert.csdnimg.cn/aHR0cHM6Ly91cGxvYWQtaW1hZ2VzLmppYW5zaHUuaW8vdXBsb2FkX2ltYWdlcy82NjQ1MDcyLWRmMzk0MDBhNWNjMzU1MWIucG5nP2ltYWdlTW9ncjIvYXV0by1vcmllbnQvc3RyaXB8aW1hZ2VWaWV3Mi8yL3cvMTIwMC9mb3JtYXQvd2VicA?x-oss-process=image/format,png)
+![docker in windows](https://imgconvert.csdnimg.cn/aHR0cHM6Ly91cGxvYWQtaW1hZ2VzLmppYW5zaHUuaW8vdXBsb2FkX2ltYWdlcy82NjQ1MDcyLWRmMzk0MDBhNWNjMzU1MWIucG5nP2ltYWdlTW9ncjIvYXV0by1vcmllbnQvc3RyaXB8aW1hZ2VWaWV3Mi8yL3cvMTIwMC9mb3JtYXQvd2VicA?x-oss-process=image/format,png)
 
 设计架构为在win11 inside  preview版本中我们用docker和cuda,在普通win10版本中我们只用docker，全部安装Minancoda
 
