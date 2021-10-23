@@ -1,16 +1,18 @@
 # 总体
 
-参考nvidia和 [微软官方文档](https://docs.microsoft.com/zh-cn/windows/ai/directml/gpu-cuda-in-wsl)安装测试。
+* 参考nvidia和 [微软官方文档](https://docs.microsoft.com/zh-cn/windows/ai/directml/gpu-cuda-in-wsl)安装测试。
 
-nvidia驱动安装注意每个显卡适配都不一样,参考[nvidia](https://www.nvidia.com/download/index.aspx?lang=en-us)
+* nvidia驱动安装注意每个显卡适配都不一样,参考[nvidia](https://www.nvidia.com/download/index.aspx?lang=en-us)
 
-cuda工具的安装不需要安装最新的版本,要到[这里](https://developer.nvidia.com/cuda-toolkit-archive)去找老版本,目前看来最高标配是**11.4.2-470_470.57.02**
+* cuda工具的安装不需要安装最新的版本,要到[这里](https://developer.nvidia.com/cuda-toolkit-archive)去找老版本,目前看来最高标配是**11.4.2-470_470.57.02**
 
-动手前仔细阅读[11.4.2文本](https://docs.nvidia.com/cuda/archive/11.4.2/)
+* 动手前仔细阅读[11.4.2文本](https://docs.nvidia.com/cuda/archive/11.4.2/)
 
-如果按照[nvidia官方](https://docs.nvidia.com/cuda/wsl-user-guide/index.html)顺序是错误的，原因在于windows内部版会提前预装了cuda,目前已经到了11.10版本;
+* 注意[nvidia官方](https://docs.nvidia.com/cuda/wsl-user-guide/index.html)安装顺序
 
-另外关于是否在ubuntu中安装docker，目前windows docker已经支持wls2，注意下面细节就好
+* windows内部版会提前预装了cuda,目前已经到了11.10版本;使用命令'wsl -l -o'查看在线可以安装的wsl子系统版本
+
+* 另外关于是否在ubuntu中安装docker，目前windows docker已经支持wls2
 
 ![docker in windows](https://imgconvert.csdnimg.cn/aHR0cHM6Ly91cGxvYWQtaW1hZ2VzLmppYW5zaHUuaW8vdXBsb2FkX2ltYWdlcy82NjQ1MDcyLWRmMzk0MDBhNWNjMzU1MWIucG5nP2ltYWdlTW9ncjIvYXV0by1vcmllbnQvc3RyaXB8aW1hZ2VWaWV3Mi8yL3cvMTIwMC9mb3JtYXQvd2VicA?x-oss-process=image/format,png)
 
