@@ -30,6 +30,8 @@ https://gsy00517.github.io/ubuntu20200126083448/
 
 `sudo dpkg -P cuda-repo-wsl-ubuntu-11-5-local`
 
+`sudo dpkg --purge --force-all nvidia-kernel-common-495`
+
 # 命令重点
 
 完整版
