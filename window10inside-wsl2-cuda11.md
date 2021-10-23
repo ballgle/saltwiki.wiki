@@ -10,7 +10,7 @@
 
 * 注意[nvidia官方](https://docs.nvidia.com/cuda/wsl-user-guide/index.html)安装顺序
 
-* windows内部版会提前预装了cuda,目前已经到了11.10版本;使用命令'wsl -l -o'查看在线可以安装的wsl子系统版本
+* windows内部版会提前预装了cuda,目前已经到了11.10版本;使用命令`wsl -l -o`查看在线可以安装的wsl子系统版本
 
 * 另外关于是否在ubuntu中安装docker，目前windows docker已经支持wls2
 
