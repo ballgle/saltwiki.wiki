@@ -368,3 +368,7 @@ sudo ln -s lib/* lib2
 之后将文件/etc/ld.so.conf.d/ld.wsl.conf中的 /usr/lib/wsl/lib 改为 /usr/lib/wsl/lib2
 
 注意更改链接路径之后，以后更新驱动之后需要重新链接，否则lib2中和lib中不一致从而导致wsl中不可使用windows下的驱动
+
+## tensorflow 验证 
+
+`docker run -it --gpus all -p 8888:8888 tensorflow/tensorflow:latest-gpu-py3-jupyter  `
