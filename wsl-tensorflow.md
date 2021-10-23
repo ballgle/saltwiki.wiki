@@ -19,6 +19,8 @@ https://www.tensorflow.org/install/gpu
 
 docker run -it --gpus all -p 8888:8888 tensorflow/tensorflow:latest-gpu-py3-jupyter 
 
+docker run --gpus all -it --shm-size=1g --ulimit memlock=-1 --ulimit stack=67108864 nvcr.io/nvidia/tensorflow:20.03-tf2-py3
+
 ### tf 1.15
 
 `import tensorflow as tf`
