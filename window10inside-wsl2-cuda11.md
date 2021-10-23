@@ -30,6 +30,22 @@ https://gsy00517.github.io/ubuntu20200126083448/
 
 `sudo dpkg -P cuda-repo-wsl-ubuntu-11-5-local`
 
+# 命令重点
+
+完整版
+
+```
+wget https://mirrors.aliyun.com/nvidia-cuda/ubuntu2004/x86_64/cuda-ubuntu2004.pin
+sudo mv cuda-ubuntu2004.pin /etc/apt/preferences.d/cuda-repository-pin-600
+sudo apt-key adv --fetch-keys https://mirrors.aliyun.com/nvidia-cuda/ubuntu2004/x86_64/7fa2af80.pub
+sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys F60F4B3D7FA2AF80
+
+sudo add-apt-repository "deb https://mirrors.aliyun.com/nvidia-cuda/ubuntu2004/x86_64/ /"
+
+sudo apt-get update
+sudo apt-get -y install cuda-11-4  # -y：yes，在命令行交互提示中，直接输入 yes
+sudo apt-get install -y cuda-toolkit-11-4
+```
 在没有安装toolkit之前,安装完cuda-11-4之后是这样的:
 ```
 ii  libnvidia-cfg1-495:amd64             495.29.05-0ubuntu1                    amd64        NVIDIA binary OpenGL/GLX configuration library
@@ -169,20 +185,7 @@ https://zhuanlan.zhihu.com/p/350399229  win10的wsl2安装cuda并配置pytorch]
 
 https://blog.csdn.net/Veritaz/article/details/113826386 用阿里云镜像加速CUDA安装（Ubuntu20.04）
 
-完整版
 
-```
-wget https://mirrors.aliyun.com/nvidia-cuda/ubuntu2004/x86_64/cuda-ubuntu2004.pin
-sudo mv cuda-ubuntu2004.pin /etc/apt/preferences.d/cuda-repository-pin-600
-sudo apt-key adv --fetch-keys https://mirrors.aliyun.com/nvidia-cuda/ubuntu2004/x86_64/7fa2af80.pub
-sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys F60F4B3D7FA2AF80
-
-sudo add-apt-repository "deb https://mirrors.aliyun.com/nvidia-cuda/ubuntu2004/x86_64/ /"
-
-sudo apt-get update
-sudo apt-get -y install cuda-11-4
-sudo apt-get install -y cuda-toolkit-11-4
-```
 
 `PS C:\Users\xxz> wsl --install`
 `Windows Subsystem for Linux is already installed.`
