@@ -53,6 +53,50 @@ ii  screen-resolution-extra              0.18build1                            a
 ii  xserver-xorg-video-nvidia-495        495.29.05-0ubuntu1                    amd64        NVIDIA binary Xorg driver
 ```
 
+cuda这样:
+```
+ii  cuda-11-4                            11.4.2-1                              amd64        CUDA 11.4 meta-package
+ii  cuda-cccl-11-4                       11.4.122-1                            amd64        CUDA CCCL
+ii  cuda-command-line-tools-11-4         11.4.2-1                              amd64        CUDA command-line tools
+ii  cuda-compiler-11-4                   11.4.2-1                              amd64        CUDA compiler
+ii  cuda-cudart-11-4                     11.4.108-1                            amd64        CUDA Runtime native Libraries
+ii  cuda-cudart-dev-11-4                 11.4.108-1                            amd64        CUDA Runtime native dev links, headers
+ii  cuda-cuobjdump-11-4                  11.4.120-1                            amd64        CUDA cuobjdump
+ii  cuda-cupti-11-4                      11.4.120-1                            amd64        CUDA profiling tools runtime libs.
+ii  cuda-cupti-dev-11-4                  11.4.120-1                            amd64        CUDA profiling tools interface.
+ii  cuda-cuxxfilt-11-4                   11.4.120-1                            amd64        CUDA cuxxfilt
+ii  cuda-demo-suite-11-4                 11.4.100-1                            amd64        Demo suite for CUDA
+ii  cuda-documentation-11-4              11.4.126-1                            amd64        CUDA documentation
+ii  cuda-driver-dev-11-4                 11.4.108-1                            amd64        CUDA Driver native dev stub library
+ii  cuda-drivers                         495.29.05-1                           amd64        CUDA Driver meta-package, branch-agnostic
+ii  cuda-drivers-495                     495.29.05-1                           amd64        CUDA Driver meta-package, branch-specific
+ii  cuda-gdb-11-4                        11.4.120-1                            amd64        CUDA-GDB
+ii  cuda-libraries-11-4                  11.4.2-1                              amd64        CUDA Libraries 11.4 meta-package
+ii  cuda-libraries-dev-11-4              11.4.2-1                              amd64        CUDA Libraries 11.4 development meta-package
+ii  cuda-memcheck-11-4                   11.4.120-1                            amd64        CUDA-MEMCHECK
+ii  cuda-nsight-11-4                     11.4.120-1                            amd64        CUDA nsight
+ii  cuda-nsight-compute-11-4             11.4.2-1                              amd64        NVIDIA Nsight Compute
+ii  cuda-nsight-systems-11-4             11.4.2-1                              amd64        NVIDIA Nsight Systems
+ii  cuda-nvcc-11-4                       11.4.120-1                            amd64        CUDA nvcc
+ii  cuda-nvdisasm-11-4                   11.4.120-1                            amd64        CUDA disassembler
+ii  cuda-nvml-dev-11-4                   11.4.120-1                            amd64        NVML native dev links, headers
+ii  cuda-nvprof-11-4                     11.4.120-1                            amd64        CUDA Profiler tools
+ii  cuda-nvprune-11-4                    11.4.120-1                            amd64        CUDA nvprune
+ii  cuda-nvrtc-11-4                      11.4.120-1                            amd64        NVRTC native runtime libraries
+ii  cuda-nvrtc-dev-11-4                  11.4.120-1                            amd64        NVRTC native dev links, headers
+ii  cuda-nvtx-11-4                       11.4.120-1                            amd64        NVIDIA Tools Extension
+ii  cuda-nvvp-11-4                       11.4.120-1                            amd64        CUDA Profiler tools
+ii  cuda-runtime-11-4                    11.4.2-1                              amd64        CUDA Runtime 11.4 meta-package
+ii  cuda-samples-11-4                    11.4.120-1                            amd64        CUDA example applications
+ii  cuda-sanitizer-11-4                  11.4.120-1                            amd64        CUDA Sanitizer
+ii  cuda-toolkit-11-4                    11.4.2-1                              amd64        CUDA Toolkit 11.4 meta-package
+ii  cuda-toolkit-11-4-config-common      11.4.108-1                            all          Common config package for CUDA Toolkit 11.4.
+ii  cuda-toolkit-11-config-common        11.5.50-1                             all          Common config package for CUDA Toolkit 11.
+ii  cuda-toolkit-config-common           11.5.50-1                             all          Common config package for CUDA Toolkit.
+ii  cuda-tools-11-4                      11.4.2-1                              amd64        CUDA Tools meta-package
+ii  cuda-visual-tools-11-4               11.4.2-1                              amd64        CUDA visual tools
+```
+
 ![docker in windows](https://imgconvert.csdnimg.cn/aHR0cHM6Ly91cGxvYWQtaW1hZ2VzLmppYW5zaHUuaW8vdXBsb2FkX2ltYWdlcy82NjQ1MDcyLWRmMzk0MDBhNWNjMzU1MWIucG5nP2ltYWdlTW9ncjIvYXV0by1vcmllbnQvc3RyaXB8aW1hZ2VWaWV3Mi8yL3cvMTIwMC9mb3JtYXQvd2VicA?x-oss-process=image/format,png)
 
 设计架构为在win11 inside  preview版本中我们用docker和cuda,在普通win10版本中我们只用docker，全部安装Minancoda
