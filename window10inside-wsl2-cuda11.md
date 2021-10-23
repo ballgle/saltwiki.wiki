@@ -244,9 +244,9 @@ GPU Device 0: "Pascal" with compute capability 6.1
 
 or Users can also now query the GPU architecture in plain text using "nvidia-smi -q"
 
-###  /mnt目录下挂载的文件系统默认权限为777的问题
+###  /mnt目录下挂载的文件系统默认权限为777的问题,参考[微软](https://docs.microsoft.com/en-us/windows/wsl/wsl-config)
 
-把下面automount的选项添加到/etc/wsl.conf文件中
+把下面automount的选项添加到/etc/wsl.conf文件中,[新建或者修改](https://newbedev.com/unable-to-change-file-permissions-on-ubuntu-bash-for-windows-10)
 ```
 [automount]
 enabled = true
