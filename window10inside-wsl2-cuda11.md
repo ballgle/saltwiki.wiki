@@ -20,11 +20,19 @@
 
 https://gsy00517.github.io/ubuntu20200126083448/
 
+先看看安装好了哪些包,前面两个字母为ii正常,rc什么的都有问题:
+
+`dpkg -l | grep nvidia`
+
+` dpkg -l | grep cuda`
+
 例如用下面命令彻底删除:
 
 `sudo dpkg -P cuda-repo-wsl-ubuntu-11-5-local`
 
-![docker in windows](https://imgconvert.csdnimg.cn/aHR0cHM6Ly91cGxvYWQtaW1hZ2VzLmppYW5zaHUuaW8vdXBsb2FkX2ltYWdlcy82NjQ1MDcyLWRmMzk0MDBhNWNjMzU1MWIucG5nP2ltYWdlTW9ncjIvYXV0by1vcmllbnQvc3RyaXB8aW1hZ2VWaWV3Mi8yL3cvMTIwMC9mb3JtYXQvd2VicA?x-oss-process=image/format,png)
+![docker in windows]
+
+(https://imgconvert.csdnimg.cn/aHR0cHM6Ly91cGxvYWQtaW1hZ2VzLmppYW5zaHUuaW8vdXBsb2FkX2ltYWdlcy82NjQ1MDcyLWRmMzk0MDBhNWNjMzU1MWIucG5nP2ltYWdlTW9ncjIvYXV0by1vcmllbnQvc3RyaXB8aW1hZ2VWaWV3Mi8yL3cvMTIwMC9mb3JtYXQvd2VicA?x-oss-process=image/format,png)
 
 设计架构为在win11 inside  preview版本中我们用docker和cuda,在普通win10版本中我们只用docker，全部安装Minancoda
 
