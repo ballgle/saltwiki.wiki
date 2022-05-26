@@ -24,6 +24,8 @@ https://github.com/DaoCalendar/wsl_XWin_Cygwin
 
 https://github.com/microsoft/WSL/issues/4150  参考
 
+https://gist.github.com/andyneff/712b2b02e1757f23526776a997856c29
+
 增加规则： 
 
 New-NetFirewallRule -DisplayName "WSL" -Direction Inbound  -InterfaceAlias "vEthernet (WSL)"  -Action Allow
@@ -42,6 +44,8 @@ Remove-NetFireWallRule -DisplayName 'WSL'
 
 再不行，用 https://github.com/paddlelaw/proxychains-ng
 
+或者 https://github.com/haad/proxychains
+
 `proxychains4 curl -x "socks5://172.17.32.1:10810" https://www.google.com`
 
 ## 安装输入法
@@ -49,3 +53,22 @@ Remove-NetFireWallRule -DisplayName 'WSL'
 /mnt/d/downloads# dpkg -i sogoupinyin_4.0.1.2123_amd64.deb
 
 https://blog.csdn.net/kan2016/article/details/105735645
+
+## kali-linux
+
+https://www.kali.org/blog/kali-linux-in-the-windows-app-store/
+
+https://www.kali.org/blog/win-kex-version-2-0/
+
+The installation of Win-KeX is as easy as always:
+
+`sudo apt upgrade && sudo apt install -y kali-win-kex (in a [Kali WSL installation](https://www.kali.org/docs/wsl/win-kex/)/)`
+
+`Win-KeX now supports two dedicated modes:`
+
+`Win-KeX Window mode is the classic Win-KeX look and feel with one dedicated window for the Kali Linux desktop. To launch Win-KeX in Window mode with sound support, type: kex --win -s`
+
+`Win-KeX SL mode provides a seamless integration of Kali Linux into the Windows desktop with the Windows Start menu at the bottom and the Kali panel at the top of the screen. All applications are launched in their own windows sharing the same desktop as Windows applications. kex --sl --s`
+`To enable sound:`
+`Start Win-KeX with the --sound or -s command line parameter. We’ve been watching Blu-rays in Win-KeX SL without problems. Why you ask? Because - now we can ;-)`
+
