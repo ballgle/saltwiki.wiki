@@ -1,5 +1,7 @@
 # 总体
 
+* winget install Canonical.Ubuntu  比从msstore安装ubuntu更好点，先用winget list检查下
+
 * 参考nvidia和 [微软官方文档](https://docs.microsoft.com/zh-cn/windows/ai/directml/gpu-cuda-in-wsl)安装测试。
 
 * nvidia驱动安装注意每个显卡适配都不一样,参考[nvidia](https://www.nvidia.com/download/index.aspx?lang=en-us)
