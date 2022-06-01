@@ -46,9 +46,15 @@ Remove-NetFireWallRule -DisplayName 'WSL'
 
 或者 https://github.com/haad/proxychains
 
+https://www.jianshu.com/p/b08df324cee7  
+
+`sudo apt install proxychains4`
+
 `proxychains4 curl -x "socks5://172.17.32.1:10810" https://www.google.com`
 
 ## 安装输入法
+
+建议安装fictx5 
 
 /mnt/d/downloads# dpkg -i sogoupinyin_4.0.1.2123_amd64.deb
 
