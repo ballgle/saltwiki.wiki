@@ -104,3 +104,9 @@ sudo apt install fcitx5 fcitx5-*
 ```
 sudo apt install fcitx5 fcitx5-frontend-qt5 fcitx5-frontend-gtk3 fcitx5-frontend-gtk2 fcitx5-chinese-addons
 ```
+
+## 代理设置更高级
+
+https://www.geeksforgeeks.org/how-to-setup-proxychains-in-linux-without-any-errors/
+
+[一次性解决wsl的ip经常更换的问题](https://zhuanlan.zhihu.com/p/163060687)
