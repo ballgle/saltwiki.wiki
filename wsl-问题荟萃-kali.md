@@ -85,3 +85,19 @@ The installation of Win-KeX is as easy as always:
 `To enable sound:`
 `Start Win-KeX with the --sound or -s command line parameter. We’ve been watching Blu-rays in Win-KeX SL without problems. Why you ask? Because - now we can ;-)`
 
+在 Ubuntu 20.10+ 中可以直接使用系统软件源安装, 而在长期支持版本 20.04 上需要先添加 ppa:
+
+而在更早版本中安装未测试, 故不保证能正常使用.
+
+安装
+接下来就是安装 Fcitx5 框架与想要的输入法 (以中文输入法为例), 省事点可以全安装:
+```
+sudo add-apt-repository ppa:hosxy/fcitx5
+sudo apt install fcitx5 fcitx5-*
+```
+
+或者简化一下只需要以下安装也就足以正常输入中文了:
+
+```
+sudo apt install fcitx5 fcitx5-frontend-qt5 fcitx5-frontend-gtk3 fcitx5-frontend-gtk2 fcitx5-chinese-addons
+```
