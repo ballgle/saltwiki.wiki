@@ -85,6 +85,9 @@ The installation of Win-KeX is as easy as always:
 `To enable sound:`
 `Start Win-KeX with the --sound or -s command line parameter. We’ve been watching Blu-rays in Win-KeX SL without problems. Why you ask? Because - now we can ;-)`
 
+
+## [fictx5 安装](https://zhuanlan.zhihu.com/p/415648411)
+
 在 Ubuntu 20.10+ 中可以直接使用系统软件源安装, 而在长期支持版本 20.04 上需要先添加 ppa:
 
 而在更早版本中安装未测试, 故不保证能正常使用.
