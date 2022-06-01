@@ -14,6 +14,9 @@ https://pinyin.sogou.com/linux/guide  安装搜狗输入法
 
 关于设置代理：
 
+建议用proxychains4
+
+
 https://www.jianshu.com/p/0403797c13b6
 
 https://segmentfault.com/a/1190000041463008  防火墙设置
@@ -49,6 +52,10 @@ Remove-NetFireWallRule -DisplayName 'WSL'
 https://www.jianshu.com/p/b08df324cee7  
 
 `sudo apt install proxychains4`
+
+`sudo vim /etc/proxychains4.conf`
+
+`sudo proxychains4 firefox`
 
 `proxychains4 curl -x "socks5://172.17.32.1:10810" https://www.google.com`
 
